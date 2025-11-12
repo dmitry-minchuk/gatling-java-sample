@@ -1,0 +1,34 @@
+# IDE and Editor
+.claude/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.env.local
+
+# Node.js
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+yarn.lock
+
+# OS files
+Thumbs.db
+
+# Dependencies
+dist/
+build/
+
+# Logs
+logs/
+*.log
+
+# K6 Reports
+k6-report.html
+
+# IDE
+.VS
+.VSCode
